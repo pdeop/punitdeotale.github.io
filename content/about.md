@@ -5,7 +5,9 @@ description: "SDM at AWS. Writing about technology, cloud security, identity sys
 showAuthor: false
 ---
 
-![Punit Deotale](/images/punit_ai.jpg)
+<div class="dc-portrait about-portrait">
+  <div class="dc-frame"><img src="/images/punit-deco.jpg" alt="Punit Deotale"></div>
+</div>
 
 I'm an environmentalist who is deeply troubled by how we are destroying our planet and the ecosystems we belong to. We are one with nature. We are part of it, not separate from it. And somewhere along the way our species moved so far away from our place on this incredible planet. That keeps me up at night!
 

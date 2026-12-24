@@ -144,6 +144,9 @@ h1, h2, h3, h4, h5, h6 {
   22px 100%, 22px calc(100% - 6px), 0 calc(100% - 6px), 0 calc(100% - 22px),
   6px calc(100% - 22px), 6px 22px, 0 22px, 0 6px, 22px 6px); }
 .dc-portrait img { display: block; width: 100%; height: auto; }
+/* framed portrait used inside prose (About page) */
+.about-portrait { width: min(420px, 85%); margin: 0.5rem auto 2.5rem; }
+.prose .about-portrait img { border: 0; border-radius: 0; }
 .dc-portrait::after { content: ""; position: absolute; inset: 13px; pointer-events: none;
   border: 1px solid rgba(var(--color-primary-200), 0.55); }
 
