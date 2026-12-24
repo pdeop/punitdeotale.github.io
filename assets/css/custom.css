@@ -29,12 +29,36 @@ body, html {
   color: rgb(var(--color-neutral));
   -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
 }
-/* faint vertical deco pinstripe, very quiet */
+/* faint art-deco diamond lattice, very quiet */
 body {
-  background-image: repeating-linear-gradient(90deg, transparent, transparent 78px,
-    rgba(var(--color-primary-500), 0.018) 78px, rgba(var(--color-primary-500), 0.018) 79px);
+  background-image:
+    repeating-linear-gradient(45deg, transparent 0 46px, rgba(var(--color-primary-500), 0.016) 46px 47px),
+    repeating-linear-gradient(-45deg, transparent 0 46px, rgba(var(--color-primary-500), 0.016) 46px 47px),
+    repeating-linear-gradient(90deg, transparent 0 158px, rgba(var(--color-primary-500), 0.012) 158px 159px);
   background-attachment: fixed;
 }
+
+/* ── Fixed deco background: side fan ornaments ──────────────────────── */
+.dc-decobg { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+.dc-decobg::before, .dc-decobg::after {
+  content: ""; position: absolute; top: 50%; transform: translateY(-50%);
+  width: 320px; height: 720px;
+}
+.dc-decobg::before {
+  left: -170px;
+  background: repeating-conic-gradient(from -34deg at 0% 50%,
+    rgba(var(--color-primary-500), 0.05) 0 0.45deg, transparent 0.45deg 6.4deg);
+  -webkit-mask: radial-gradient(circle at 0% 50%, #000 0%, transparent 74%);
+          mask: radial-gradient(circle at 0% 50%, #000 0%, transparent 74%);
+}
+.dc-decobg::after {
+  right: -170px;
+  background: repeating-conic-gradient(from 146deg at 100% 50%,
+    rgba(var(--color-primary-500), 0.05) 0 0.45deg, transparent 0.45deg 6.4deg);
+  -webkit-mask: radial-gradient(circle at 100% 50%, #000 0%, transparent 74%);
+          mask: radial-gradient(circle at 100% 50%, #000 0%, transparent 74%);
+}
+@media (max-width: 1100px) { .dc-decobg { display: none; } }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--dc-display); font-weight: 600; letter-spacing: 0.01em;
