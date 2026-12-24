@@ -1,38 +1,48 @@
-{{/* Aurora ambiance — starfield + soft glows behind all content (dark only) */}}
-<div class="aurora-glow teal" aria-hidden="true"></div>
-<div class="aurora-glow violet" aria-hidden="true"></div>
-<canvas id="aurora-sky" aria-hidden="true"></canvas>
-<script>
-  (function () {
-    var c = document.getElementById('aurora-sky');
-    if (!c || !document.documentElement.classList.contains('dark')) { if (c) c.style.display = 'none'; return; }
-    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var ctx = c.getContext('2d'), dpr = Math.min(window.devicePixelRatio || 1, 2), stars = [], raf = null, t = 0;
-    function seed() {
-      var w = c.width, h = c.height, n = Math.max(50, Math.floor((w / dpr) / 14));
-      stars = [];
-      for (var i = 0; i < n; i++) stars.push({
-        x: (Math.abs(Math.sin(i * 12.9898) * 43758.5453) % 1) * w,
-        y: (Math.abs(Math.sin(i * 78.233) * 12543.331) % 1) * h,
-        r: ((Math.abs(Math.sin(i * 3.71)) % 1) * 1.2 + 0.35) * dpr,
-        p: (Math.abs(Math.sin(i * 5.17)) % 1) * 6.2832,
-        s: 0.3 + (Math.abs(Math.cos(i * 2.31)) % 1) * 0.6,
-        hue: i % 9 === 0 ? '157,139,245' : (i % 6 === 0 ? '65,220,200' : '210,214,240')
-      });
-    }
-    function resize() { c.width = Math.floor(window.innerWidth * dpr); c.height = Math.floor(window.innerHeight * dpr); seed(); }
-    function draw() {
-      ctx.clearRect(0, 0, c.width, c.height);
-      for (var i = 0; i < stars.length; i++) {
-        var st = stars[i], tw = reduce ? 0.6 : 0.35 + 0.45 * (0.5 + 0.5 * Math.sin(t * st.s + st.p));
-        ctx.globalAlpha = tw; ctx.fillStyle = 'rgb(' + st.hue + ')';
-        ctx.beginPath(); ctx.arc(st.x, st.y, st.r, 0, 6.2832); ctx.fill();
-      }
-      ctx.globalAlpha = 1;
-      if (!reduce) { t += 0.010; raf = requestAnimationFrame(draw); }
-    }
-    function start() { if (raf) cancelAnimationFrame(raf); resize(); draw(); }
-    window.addEventListener('resize', start, { passive: true });
-    start();
-  })();
-</script>
+{{/* Deco footer ornament — gold sunburst fan + stepped art-deco skyline.
+     Styling in custom.css (.dc-skyline / .dc-footer-*). */}}
+<div class="dc-footer-ornament" aria-hidden="true">
+  <div class="dc-footer-fan">
+    <svg viewBox="0 0 120 72" xmlns="http://www.w3.org/2000/svg">
+      <g stroke="#d4b15e" stroke-width="1.3" fill="none" opacity="0.9">
+        <line x1="60" y1="66" x2="6.8" y2="56.6"/>
+        <line x1="60" y1="66" x2="13.2" y2="39"/>
+        <line x1="60" y1="66" x2="25.3" y2="24.6"/>
+        <line x1="60" y1="66" x2="41.5" y2="15.3"/>
+        <line x1="60" y1="66" x2="60" y2="12"/>
+        <line x1="60" y1="66" x2="78.5" y2="15.3"/>
+        <line x1="60" y1="66" x2="94.7" y2="24.6"/>
+        <line x1="60" y1="66" x2="106.8" y2="39"/>
+        <line x1="60" y1="66" x2="113.2" y2="56.6"/>
+      </g>
+      <path d="M60 60 l6 6 -6 6 -6 -6 z" fill="#d4b15e"/>
+    </svg>
+  </div>
+
+  <div class="dc-skyline">
+    <svg viewBox="0 0 1440 240" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
+      <!-- back ridge -->
+      <polygon fill="#12271d" points="0,240 0,170 160,100 300,165 460,95 640,170 820,110 1010,175 1190,100 1360,160 1440,120 1440,240"/>
+      <!-- front ridge -->
+      <polygon fill="#234e3d" points="0,240 0,200 120,150 260,205 420,140 600,205 780,150 960,205 1140,145 1320,200 1440,165 1440,240"/>
+      <!-- copper ziggurats -->
+      <g fill="#a55a30">
+        <g>
+          <rect x="200" y="170" width="100" height="70"/><rect x="216" y="140" width="68" height="30"/><rect x="232" y="118" width="36" height="22"/>
+        </g>
+        <g>
+          <rect x="670" y="160" width="100" height="80"/><rect x="686" y="128" width="68" height="32"/><rect x="702" y="104" width="36" height="24"/>
+        </g>
+        <g>
+          <rect x="1130" y="172" width="96" height="68"/><rect x="1146" y="144" width="64" height="28"/><rect x="1162" y="122" width="32" height="22"/>
+        </g>
+      </g>
+      <g stroke="#d4b15e" stroke-width="2">
+        <line x1="250" y1="118" x2="250" y2="100"/>
+        <line x1="720" y1="104" x2="720" y2="84"/>
+        <line x1="1178" y1="122" x2="1178" y2="104"/>
+      </g>
+      <!-- gold baseline -->
+      <rect x="0" y="236" width="1440" height="3" fill="#d4b15e" opacity="0.85"/>
+    </svg>
+  </div>
+</div>

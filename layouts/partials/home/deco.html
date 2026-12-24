@@ -1,0 +1,49 @@
+{{/* Punit Deotale — Deco homepage: sunburst hero + framed portrait + cards.
+     Styling is self-contained in custom.css (.dc-* / .deco-* classes) and
+     the deco color scheme. */}}
+
+{{ $mainPosts := where .Site.RegularPages "Type" "in" .Site.Params.mainSections }}
+
+{{ $img := resources.Get (.Site.Params.Author.image | default "images/punit_ai.jpg") }}
+{{ with $img }}{{ if not (eq .MediaType.SubType "svg") }}{{ $img = .Fill "720x720 Center q92" }}{{ end }}{{ end }}
+
+<!-- ── Hero ────────────────────────────────────────────────────────── -->
+<section class="dc-hero">
+  <div class="dc-hero-grid">
+    <div class="dc-hero-copy">
+      <p class="dc-eyebrow">Identity · Longevity · The Future</p>
+      <h1 class="dc-title">On security, longevity, and the <span class="gold">future</span> we're building.</h1>
+      <p class="dc-tagline">{{ .Site.Params.Author.bio | default .Site.Params.description }}</p>
+      <div class="dc-cta">
+        <a class="deco-btn" href="{{ "/blog/" | relURL }}">Read the blog</a>
+        <a class="deco-btn deco-btn-ghost" href="{{ "/about/" | relURL }}">About me</a>
+      </div>
+    </div>
+    {{ with $img }}
+    <div class="dc-portrait">
+      <div class="dc-frame"><img src="{{ .RelPermalink }}" alt="{{ $.Site.Params.Author.name | default `Punit Deotale` }}" width="360" height="360"></div>
+    </div>
+    {{ end }}
+  </div>
+</section>
+
+<!-- ── Recent writing ──────────────────────────────────────────────── -->
+<div class="dc-section">
+  <h2 class="deco-label">Recent writing</h2>
+</div>
+<div class="dc-section-end">
+  <div class="dc-cards">
+    {{ range first 6 $mainPosts }}
+      {{ $cat := "" }}
+      {{ with .Params.categories }}{{ $cat = index . 0 }}{{ else }}{{ with $.Params.tags }}{{ $cat = index . 0 }}{{ end }}{{ end }}
+      <a class="dc-card" href="{{ .RelPermalink }}">
+        {{ with $cat }}<div class="dc-cat">{{ . }}</div>{{ end }}
+        <div class="dc-card-title">{{ .Title }}</div>
+        <div class="dc-card-meta">{{ .Date.Format "January 2006" }}{{ with .ReadingTime }} · {{ . }} min{{ end }}</div>
+      </a>
+    {{ end }}
+  </div>
+  <div style="margin-top:1.6rem">
+    <a class="deco-btn deco-btn-ghost" href="{{ "/blog/" | relURL }}">All posts →</a>
+  </div>
+</div>

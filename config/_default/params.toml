@@ -1,4 +1,4 @@
-colorScheme = "aurora"
+colorScheme = "deco"
 defaultAppearance = "dark"
 autoSwitchAppearance = false
 
@@ -22,7 +22,7 @@ Logo = "images/punit_ai.jpg"
   showScrollToTop = true
 
 [homepage]
-  layout = "aurora"
+  layout = "deco"
   showRecent = true
   showRecentItems = 6
   showMoreLink = true

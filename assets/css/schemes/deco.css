@@ -1,0 +1,45 @@
+/* Punit Deotale — "Deco" scheme (modern art deco)
+   Inspired by the Trail Spark design: deep emerald ground, warm gold,
+   copper secondary, cream text.
+     primary   = brass gold   (#d4b15e)
+     secondary = copper        (#a55a30)
+     neutrals  = emerald → cream
+*/
+:root {
+  /* Neutrals — deep emerald ground, cream text */
+  --color-neutral: 242, 236, 221;      /* cream (#f2ecdd) — default text */
+  --color-neutral-50: 248, 244, 235;   /* near-white cream */
+  --color-neutral-100: 242, 236, 221;  /* cream */
+  --color-neutral-200: 209, 214, 200;
+  --color-neutral-300: 157, 176, 162;  /* sage mist */
+  --color-neutral-400: 120, 140, 126;
+  --color-neutral-500: 86, 105, 92;
+  --color-neutral-600: 46, 74, 60;     /* mid emerald */
+  --color-neutral-700: 24, 46, 36;     /* panel emerald */
+  --color-neutral-800: 15, 33, 25;     /* deeper emerald */
+  --color-neutral-900: 9, 20, 15;      /* near-black emerald ground (#09140f) */
+
+  /* Primary — brass gold */
+  --color-primary-50: 250, 244, 225;
+  --color-primary-100: 246, 235, 198;
+  --color-primary-200: 240, 221, 156;
+  --color-primary-300: 232, 205, 120;
+  --color-primary-400: 223, 191, 104;
+  --color-primary-500: 212, 177, 94;   /* #d4b15e */
+  --color-primary-600: 186, 150, 70;
+  --color-primary-700: 150, 118, 52;
+  --color-primary-800: 112, 88, 40;
+  --color-primary-900: 80, 62, 30;
+
+  /* Secondary — copper / terracotta */
+  --color-secondary-50: 250, 235, 224;
+  --color-secondary-100: 245, 214, 190;
+  --color-secondary-200: 232, 176, 140;
+  --color-secondary-300: 212, 140, 98;
+  --color-secondary-400: 191, 110, 66;
+  --color-secondary-500: 165, 90, 48;  /* #a55a30 */
+  --color-secondary-600: 138, 72, 38;
+  --color-secondary-700: 110, 56, 30;
+  --color-secondary-800: 84, 44, 26;
+  --color-secondary-900: 62, 34, 22;
+}
