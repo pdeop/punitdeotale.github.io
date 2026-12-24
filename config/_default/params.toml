@@ -9,7 +9,7 @@ enableCodeCopy = true
 
 disableImageOptimization = false
 disableTextInHeader = false
-Logo = "images/punit_ai.jpg"
+Logo = "images/punit-deco-avatar.jpg"
 
 [header]
   layout = "fixed"

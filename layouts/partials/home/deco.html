@@ -4,8 +4,8 @@
 
 {{ $mainPosts := where .Site.RegularPages "Type" "in" .Site.Params.mainSections }}
 
-{{ $img := resources.Get (.Site.Params.Author.image | default "images/punit_ai.jpg") }}
-{{ with $img }}{{ if not (eq .MediaType.SubType "svg") }}{{ $img = .Fill "720x720 Center q92" }}{{ end }}{{ end }}
+{{ $img := resources.Get "images/punit-deco.jpg" }}
+{{ with $img }}{{ $img = .Resize "700x q90" }}{{ end }}
 
 <!-- ── Hero ────────────────────────────────────────────────────────── -->
 <section class="dc-hero">
@@ -21,7 +21,7 @@
     </div>
     {{ with $img }}
     <div class="dc-portrait">
-      <div class="dc-frame"><img src="{{ .RelPermalink }}" alt="{{ $.Site.Params.Author.name | default `Punit Deotale` }}" width="360" height="360"></div>
+      <div class="dc-frame"><img src="{{ .RelPermalink }}" alt="{{ $.Site.Params.Author.name | default `Punit Deotale` }}" width="{{ .Width }}" height="{{ .Height }}"></div>
     </div>
     {{ end }}
   </div>

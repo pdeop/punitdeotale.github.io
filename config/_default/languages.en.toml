@@ -13,7 +13,7 @@ title = "Punit Deotale"
 
 [params.author]
   name = "Punit Deotale"
-  image = "images/punit_ai.jpg"
+  image = "images/punit-deco-avatar.jpg"
   headline = "SDM at AWS IAM"
   bio = "I build IAM features at AWS used by millions of customers. I also write about things I'm passionate about: technology, electric vehicles, and longevity."
   links = [
