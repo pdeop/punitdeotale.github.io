@@ -14,7 +14,11 @@ authors: ["punit-deotale"]
 
 But honestly? He had a point. My productivity went through the roof, and some of what I got done this year still feels crazy to me.
 
-I'm a huge sci-fi nerd, so I'll just say it. It feels like we're getting closer to the singularity. I think out loud and a machine builds it. I have an AI assistant that reads my email every morning and tells me what needs me. I named it Jarvis. So original, right??
+I'm a huge sci-fi nerd, so I'll just say it. It feels like we're getting closer to the Singularity.
+
+Back in 2005 I read Ray Kurzweil's *The Singularity Is Near*, and it felt like science fiction. He even visited IIT Bombay while I was on campus too, and I missed seeing him in person! Now that future is almost here.
+
+I think out loud and a machine builds it. I have an AI assistant that reads my email every morning and tells me what needs me. I named it Jarvis. So original, right??
 
 And email is the boring part! AI helps plan our family trips, finds the charging stops, researches my cars and sorts out my overdue to-dos. It helped redesign my app and built widgets for my phone. For this post it added up my electric miles, counted the trees and drew the charts. I just talked! And there's so much more that I can't even describe here.
 
@@ -100,7 +104,9 @@ And then there's sleep. 5 hours and 39 minutes a night. I know, I know. I read e
 
 So what about 2027? I think AI agents are going to go crazy. That means new security issues, everything moving at breakneck speed, and the rest of us trying to catch up. Me included! Someone has to work out who all these agents are and what they're allowed to do. That's my day job, so I'll be busy.
 
-But I'm an optimist, and I want to be part of building what comes next.
+But I'm an optimist! I think AI is going to solve some really complex problems next year, and speed up new research in computing, physics and biology. I think we'll leap through years of advancement in a single year!!
+
+That's the future I read about back in 2005, and I want to be part of building it. I'm so excited about what's next!
 
 And not everything on my 2027 roadmap is about AI. Some chapters don't get a preview.
 
