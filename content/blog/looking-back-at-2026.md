@@ -16,7 +16,9 @@ But honestly? He had a point. My productivity went through the roof, and some of
 
 I'm a huge sci-fi nerd, so I'll just say it. It feels like we're getting closer to the singularity. I think out loud and a machine builds it. I have an AI assistant that reads my email every morning and tells me what needs me. I named it Jarvis. So original, right??
 
-And email is the boring part! AI helps plan our family trips, finds the charging stops, researches my cars and sorts out my overdue to-dos. It helped redesign my app and built widgets for my phone. For this post it added up my electric miles, counted the trees and drew the charts. I just talked! Some days I can't tell where I stop and the machine starts.
+And email is the boring part! AI helps plan our family trips, finds the charging stops, researches my cars and sorts out my overdue to-dos. It helped redesign my app and built widgets for my phone. For this post it added up my electric miles, counted the trees and drew the charts. I just talked! And there's so much more that I can't even describe here.
+
+Some days I can't tell where I stop and the machine starts.
 
 I'm becoming one with the machines. So meet the Jarvis version of me.
 
