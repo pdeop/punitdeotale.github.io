@@ -20,9 +20,11 @@ Back in 2005 I read Ray Kurzweil's *The Singularity Is Near*, and it felt like s
 
 Now that future is almost here.
 
-I think out loud and a machine builds it. I have an AI assistant that reads my email every morning and tells me what needs me. I named it Jarvis. So original, right??
+I think out loud and a machine builds it. I even have my own AI assistant. I named it Jarvis. So original, right??
 
-And email is the boring part! AI helps plan our family trips, finds the charging stops, researches my cars and sorts out my overdue to-dos. It helped redesign my app and built widgets for my phone. For this post it added up my electric miles, counted the trees and drew the charts. I just talked! And there's so much more that I can't even describe here.
+Jarvis lives on a Mac mini at home. It goes through my email, calendar and to-dos and picks the three things that matter most today. It remembers who owes me a reply and tells me when they've gone quiet. It can write the email too, but nothing goes out until I tap Confirm. I do work in security, after all!
+
+And Jarvis is just one piece of it! AI helps plan our family trips, finds the charging stops, researches my cars and sorts out my overdue to-dos. It helped redesign my app and built widgets for my phone. For this post it added up my electric miles, counted the trees and drew the charts. I just talked! And there's so much more that I can't even describe here.
 
 Some days I can't tell where I stop and the machine starts.
 
@@ -35,6 +37,10 @@ I write about four things: [technology](/categories/technology/), [my work](/cat
 ---
 
 Technology first. I finally started writing, and now I have two blogs! This one kicked off in March with [why IAM is the hardest part of cloud](/blog/why-iam-is-the-hardest-part-of-cloud/). [Electric Adventurer](https://electricadventurer.com/) is where the road trips and the Rivian opinions go. I also built [Trail Spark](/blog/building-trailspark/), my hobby app for telling the story of an EV road trip, and there's an Android test build on my phone right now!
+
+I had so much fun with that one. I got to be the designer and the product manager! It even has a proper product requirements doc. For a hobby app!
+
+I also discovered Art Deco this year, and I'm in love. Both blogs, Trail Spark, even Jarvis. They all wear it now.
 
 ---
 
@@ -101,6 +107,8 @@ I walked about 2,000 miles this year. That's [the whole length of India](https:/
 And then there's sleep. 5 hours and 39 minutes a night. I know, I know. I read everything I can about living longer, and then I'm up past 1 AM. [The CDC says](https://www.cdc.gov/sleep/data-and-statistics/adults.html) at least 7 hours, so I skipped about 20 days of sleep this year. So much to do, so little time to waste on sleeping!!
 
 ![Infographic: an average night of 5 hours 39 minutes, asleep at 1:08 AM and up at 6:50 AM, against the 7 hours or more the CDC recommends. About 20 days of sleep skipped in 2026.](/images/sleep-2026.png)
+
+Have I told you how much I love Art Deco? lol
 
 ---
 
