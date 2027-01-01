@@ -16,7 +16,7 @@ But honestly? He had a point. My productivity went through the roof, and some of
 
 I'm a huge sci-fi nerd, so I'll just say it. It feels like we're getting closer to the Singularity.
 
-Back in 2005 I read Ray Kurzweil's *The Singularity Is Near*, and it felt like science fiction. He even visited IIT Bombay while I was on campus too, and I missed seeing him in person! Now that future is almost here.
+Back in 2005 I read Ray Kurzweil's *The Singularity Is Near*, and it felt like science fiction. Now that future is almost here.
 
 I think out loud and a machine builds it. I have an AI assistant that reads my email every morning and tells me what needs me. I named it Jarvis. So original, right??
 
