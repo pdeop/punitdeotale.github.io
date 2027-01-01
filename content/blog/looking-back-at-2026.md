@@ -22,7 +22,7 @@ Now that future is almost here.
 
 I think out loud and a machine builds it. I even have my own AI assistant. I named it Jarvis. So original, right??
 
-Jarvis lives on a Mac mini at home. It goes through my email, calendar and to-dos and picks the three things that matter most today. It remembers who owes me a reply and tells me when they've gone quiet. It can write the email too, but nothing goes out until I tap Confirm. I do work in security, after all!
+Jarvis lives on a Mac mini at home. It goes through my email, calendar and to-dos and picks the three things that matter most today. It remembers who owes me a reply and tells me when they've gone quiet. It can write the email too, but nothing goes out until I say so. I do work in security, after all!
 
 And Jarvis is just one piece of it! AI helps plan our family trips, finds the charging stops, researches my cars and sorts out my overdue to-dos. It helped redesign my app and built widgets for my phone. For this post it added up my electric miles, counted the trees and drew the charts. I just talked! And there's so much more that I can't even describe here.
 
@@ -40,7 +40,7 @@ Technology first. I finally started writing, and now I have two blogs! This one 
 
 I had so much fun with that one. I got to be the designer and the product manager! It even has a proper product requirements doc. For a hobby app!
 
-I also discovered Art Deco this year, and I'm in love. Both blogs, Trail Spark, even Jarvis. They all wear it now.
+I also discovered Art Deco this year, and I'm in love. This blog, Trail Spark, even Jarvis. They all wear it now.
 
 ---
 
