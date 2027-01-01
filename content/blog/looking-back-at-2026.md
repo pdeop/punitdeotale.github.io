@@ -1,0 +1,89 @@
+---
+title: "Looking Back at 2026"
+date: 2026-12-31
+draft: false
+description: "AI, AI, AI! Two blogs, a big year for IAM, three Rivians, two trips to India, 2,000 miles on foot, and not a lot of sleep."
+tags: ["personal", "year-in-review", "ai", "iam", "electric-vehicles", "longevity"]
+categories: ["Technology", "My Work", "Electric Vehicles", "Longevity and Health"]
+authors: ["punit-deotale"]
+---
+
+2026 was all about AI. AI, AI, AI! My meme of the year is [Sundar Pichai saying it](https://www.youtube.com/shorts/c3smccgjG2o) I don't even know how many times in one keynote.
+
+But honestly? He had a point. My productivity went through the roof, and some of what I got done this year still feels crazy to me.
+
+I'm a huge sci-fi nerd, so I'll just say it. It feels like we're getting closer to the singularity. I think out loud and a machine builds it. I have an AI assistant that reads my email every morning and tells me what needs me. I named it Jarvis. So original, right?? Some days I can't tell where I stop and the machine starts.
+
+I'm becoming one with the machines. So meet the Jarvis version of me.
+
+![Art Deco portrait of Punit Deotale as Jarvis, in red, green and gold armor](/images/punit-jarvis.jpg)
+
+I write about four things: [technology](/categories/technology/), [my work](/categories/my-work/), [electric cars](/categories/electric-vehicles/) and [living longer](/categories/longevity-and-health/). This year had plenty of all four.
+
+---
+
+Technology first. I finally started writing, and now I have two blogs! This one kicked off in March with [why IAM is the hardest part of cloud](/blog/why-iam-is-the-hardest-part-of-cloud/). [Electric Adventurer](https://electricadventurer.com/) is where the road trips and the Rivian opinions go. I also built [Trail Spark](/blog/building-trailspark/), my hobby app for telling the story of an EV road trip, and there's an Android test build on my phone right now!
+
+---
+
+All of that happened on the side. My day job had a big year too.
+
+I lead a team on AWS IAM, the part of AWS that decides who can do what. Setting up an IAM role has always meant leaving what you're doing, writing a policy in another tab, and hoping you got it right. I believe the easiest path should be the secure path. That's what we spent the year building.
+
+In March we shipped a way to [create a role right where you're working](https://aws.amazon.com/about-aws/whats-new/2026/03/aws-simplifies-iam-role-creation-and-setup/). In August came [IAM role manager](https://aws.amazon.com/blogs/security/how-aws-iam-role-manager-rethinks-the-starting-point-for-iam-roles/), which sets up the role for you as you build. It's already [on by default in the new AWS experience](https://aws.amazon.com/blogs/security/ease-of-use-and-secure-defaults-in-the-new-aws-experience/).
+
+In November you could [see the person or workload behind a role](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/). In December AWS previewed [an identity for every AI agent](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/). My team built the IAM console experience for both. The agent launch was featured in AWS CEO Matt Garman's re:Invent keynote. That was so cool!!
+
+None of this was just me. It was my team and a lot of others across AWS, and I'm so proud of it.
+
+---
+
+So where did the time for all this come from? AI. I don't code full-time anymore, and my ideas used to sit around waiting for a free weekend. Now I hand over the typing and keep the thinking. And I can think anywhere!
+
+Picture this. I'm walking our dog, Korra. Leash in one hand, phone in the other. I talk an idea through with Claude, send instructions to Claude Code, and it gets to work while we keep walking. Korra has no idea she's in a meeting.
+
+It's crazy how things have evolved. Building software used to mean a desk and a laptop. Now it can be a walk with the dog.
+
+At work I lean on AI even more. There it's [Amazon Quick](https://aws.amazon.com/quick/features/), and I've started building internal tools with it. I manage a team, and I'm building things again! Deciding what's worth building, and making sure it really works, is still on me.
+
+---
+
+Not everything got faster, though. Then there were the cars.
+
+We drove about 23,000 electric miles this year across three Rivians. Why three? My R1S lease ended in September, and finding a used one took three tries. I flew to Colorado Springs for the first and flew home without it. Rivian cancelled the second. The third is Forest Green, and I drive it every day. [The whole saga is here](https://electricadventurer.com/blog/buying-a-used-rivian-r1s-direct/).
+
+I believe EVs should be easier to live with than gas cars. Buying one should be easier too!
+
+---
+
+But the trips that mattered most weren't in a Rivian. We went to India twice, to Udaipur in January and then to Dehradun in November, eleven of us, as a family. A four-hour drive took eight. The elephant safari never happened. It didn't matter. We were together.
+
+We went 15 years without visiting India. Now we're catching up, and making the most of the time we have. At the start of every trip I can't wait to get back. By the end I can't seem to let myself leave.
+
+If AI gives me some time back, this is what I want it for.
+
+---
+
+That's the thing about longevity. It's not just how long we live, it's how well. Family is the how well part. Here's how I did on the rest.
+
+I walked about 2,000 miles this year. That's 4.6 million steps, about 12,700 a day, and I hit my step goal on 360 of 365 days. Korra gets a lot of the credit!
+
+And then there's sleep. 5 hours and 39 minutes a night. I know, I know. I read everything I can about living longer, and then I'm up past 1 AM. So much to do, so little time to waste on sleeping!!
+
+---
+
+So what about 2027? I think AI agents are going to go crazy. That means new security issues, everything moving at breakneck speed, and the rest of us trying to catch up. Me included! Someone has to work out who all these agents are and what they're allowed to do. That's my day job, so I'll be busy.
+
+But I'm an optimist, and I want to be part of building what comes next.
+
+And not everything on my 2027 roadmap is about AI. Some chapters don't get a preview.
+
+Happy New Year!
+
+"To boldly go where no man has gone before." 🖖
+
+P.S. I published this post just by speaking to Claude. Because I've already spent enough time setting up the infrastructure!
+
+---
+
+*I work on IAM at AWS. Opinions are my own.*
