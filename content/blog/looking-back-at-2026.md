@@ -64,11 +64,15 @@ And I didn't give anything up to do it. Big SUV, a truck, Korra in the back seat
 
 But the trips that mattered most weren't in a Rivian. We went to India twice, to Udaipur in January and then to Dehradun in November, eleven of us, as a family. A four-hour drive took eight. The elephant safari never happened. It didn't matter. We were together.
 
+![Himalayan peaks turning pink at sunset above dark blue ridges](/images/india-himalayas.jpg)
+
 We went 15 years without visiting India. We were busy building a life here, and our parents were getting older over there.
 
 That's the part of being an immigrant nobody warns you about. I chose this life, and I'm grateful for it. But when you're young you can't see what it's going to cost. Every year here is a year with them you don't get back. Stay, and you miss them. Go back, and you leave behind everything you built. There's no right answer.
 
 At the start of every trip I can't wait to get back. By the end I can't seem to let myself leave. So we're catching up now, and making the most of the time we have.
+
+![An empty road curving through tall forest near Dehradun](/images/india-forest-road.jpg)
 
 If AI gives me some time back, this is what I want it for.
 
