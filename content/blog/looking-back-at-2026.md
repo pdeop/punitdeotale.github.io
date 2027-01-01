@@ -2,7 +2,7 @@
 title: "Looking Back at 2026"
 date: 2026-12-31
 draft: false
-description: "AI, AI, AI! Two blogs, a big year for IAM, three Rivians, two trips to India, 2,000 miles on foot, and not a lot of sleep."
+description: "AI, AI, AI! Two blogs, a big year for IAM, 23,000 electric miles, two trips to India, 2,000 miles on foot, and not a lot of sleep."
 tags: ["personal", "year-in-review", "ai", "iam", "electric-vehicles", "longevity"]
 categories: ["Technology", "My Work", "Electric Vehicles", "Longevity and Health"]
 authors: ["punit-deotale"]
@@ -48,11 +48,17 @@ At work I lean on AI even more. There it's [Amazon Quick](https://aws.amazon.com
 
 ---
 
-Not everything got faster, though. Then there were the cars.
+And when I'm not walking or working, I'm driving. All electric!
 
-We drove about 23,000 electric miles this year across three Rivians. Why three? My R1S lease ended in September, and finding a used one took three tries. I flew to Colorado Springs for the first and flew home without it. Rivian cancelled the second. The third is Forest Green, and I drive it every day. [The whole saga is here](https://electricadventurer.com/blog/buying-a-used-rivian-r1s-direct/).
+We drove 23,241 electric miles this year. That's almost one lap around the planet!
 
-I believe EVs should be easier to live with than gas cars. Buying one should be easier too!
+So I did the math again. A gas SUV would have burned about 930 gallons going that far. Even after counting the electricity we used, that's about 6 tons of CO2 kept out of the sky. It would take about 100 city trees a whole year to soak that up!
+
+![Infographic: 23,241 electric miles in 2026, almost one lap of the planet. A gas SUV would have emitted 8.3 metric tons of CO2 and our Rivians 2.1, so about 6 tons were kept out of the sky, what 100 city trees soak up in a year.](/images/electric-miles-2026.png)
+
+*My math: a 25 MPG gas SUV, [EPA numbers](https://www.epa.gov/energy/ghg-equivalencies-calculator-calculations-and-references) for gas and trees, and [Washington's average grid](https://www.epa.gov/system/files/documents/2025-06/summary_tables_rev2.pdf) for charging.*
+
+And I didn't give anything up to do it. Big SUV, a truck, Korra in the back seat. The math on [my first 87,000 electric miles](https://electricadventurer.com/blog/the-28500-mile-pivot/) is over on Electric Adventurer.
 
 ---
 
