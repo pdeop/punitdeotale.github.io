@@ -46,6 +46,10 @@ Picture this. I'm walking our dog, Korra. Leash in one hand, phone in the other.
 
 It's crazy how things have evolved. Building software used to mean a desk and a laptop. Now it can be a walk with the dog.
 
+And it adds up! My side projects got more than 200 commits this year, and I merged 31 pull requests. Claude did a lot of the typing. More than half of it happened after 10 PM, which explains a few things about my sleep.
+
+![Infographic: more than 200 commits to my side projects on GitHub in 2026, 31 pull requests merged, 18 commits on the busiest day and 81 in June. More than half came after 10 PM.](/images/github-2026.png)
+
 At work I lean on AI even more. There it's [Amazon Quick](https://aws.amazon.com/quick/features/), and I've started building internal tools with it. I manage a team, and I'm building things again! Deciding what's worth building, and making sure it really works, is still on me.
 
 ---
@@ -66,11 +70,13 @@ And I didn't give anything up to do it. Big SUV, a truck, Korra in the back seat
 
 But the trips that mattered most weren't in a Rivian. We went to India twice, to Udaipur in January and then to Dehradun in November, eleven of us, as a family. A four-hour drive took eight. The elephant safari never happened. It didn't matter. We were together.
 
-![Himalayan peaks turning pink at sunset above dark blue ridges](/images/india-himalayas.jpg)
+![Collage: a lake palace in Udaipur, a Mumbai street-life mural, snowy Himalayan peaks, palm trees and city lights in Mumbai, the flight map from Dubai over the North Pole to Seattle, and snowy mountains from the plane](/images/india-collage.jpg)
 
 We went 15 years without visiting India. We were busy building a life here, and our parents were getting older over there.
 
 That's the part of being an immigrant nobody warns you about. I chose this life, and I'm grateful for it. But when you're young you can't see what it's going to cost. Every year here is a year with them you don't get back. Stay, and you miss them. Go back, and you leave behind everything you built. There's no right answer.
+
+![Himalayan peaks turning pink at sunset above dark blue ridges](/images/india-himalayas.jpg)
 
 At the start of every trip I can't wait to get back. By the end I can't seem to let myself leave. So we're catching up now, and making the most of the time we have.
 
