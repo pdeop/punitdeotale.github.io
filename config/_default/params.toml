@@ -4,6 +4,9 @@ autoSwitchAppearance = false
 
 mainSections = ["blog"]
 
+# Share image for any page without its own
+images = ["images/share-jarvis.jpg"]
+
 enableSearch = true
 enableCodeCopy = true
 

@@ -2,6 +2,7 @@
 title: "2026: The Year I Let AI Into My Life"
 date: 2026-12-31
 draft: false
+images: ["images/share-jarvis.jpg"]
 description: "AI, AI, AI! Two blogs, a big year for IAM, 23,000 electric miles, two trips to India, 2,000 miles on foot, and not a lot of sleep."
 tags: ["personal", "year-in-review", "ai", "iam", "electric-vehicles", "longevity"]
 categories: ["Technology", "My Work", "Electric Vehicles", "Longevity and Health"]
