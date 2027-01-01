@@ -64,7 +64,11 @@ And I didn't give anything up to do it. Big SUV, a truck, Korra in the back seat
 
 But the trips that mattered most weren't in a Rivian. We went to India twice, to Udaipur in January and then to Dehradun in November, eleven of us, as a family. A four-hour drive took eight. The elephant safari never happened. It didn't matter. We were together.
 
-We went 15 years without visiting India. Now we're catching up, and making the most of the time we have. At the start of every trip I can't wait to get back. By the end I can't seem to let myself leave.
+We went 15 years without visiting India. We were busy building a life here, and our parents were getting older over there.
+
+That's the part of being an immigrant nobody warns you about. I chose this life, and I'm grateful for it. But when you're young you can't see what it's going to cost. Every year here is a year with them you don't get back. Stay, and you miss them. Go back, and you leave behind everything you built. There's no right answer.
+
+At the start of every trip I can't wait to get back. By the end I can't seem to let myself leave. So we're catching up now, and making the most of the time we have.
 
 If AI gives me some time back, this is what I want it for.
 
@@ -72,9 +76,13 @@ If AI gives me some time back, this is what I want it for.
 
 That's the thing about longevity. It's not just how long we live, it's how well. Family is the how well part. Here's how I did on the rest.
 
-I walked about 2,000 miles this year. That's 4.6 million steps, about 12,700 a day, and I hit my step goal on 360 of 365 days. Korra gets a lot of the credit!
+I walked about 2,000 miles this year. That's [the whole length of India](https://knowindia.india.gov.in/profile/india-at-a-glance.php), from the Himalayas down to the ocean, on foot!! 4.6 million steps, and I hit my step goal on 360 of 365 days. Korra gets a lot of the credit!
 
-And then there's sleep. 5 hours and 39 minutes a night. I know, I know. I read everything I can about living longer, and then I'm up past 1 AM. So much to do, so little time to waste on sleeping!!
+![Infographic: about 2,000 miles on foot in 2026, the length of India from top to bottom. 4.6 million steps, 12,717 steps a day, step goal hit on 360 of 365 days.](/images/walk-2026.png)
+
+And then there's sleep. 5 hours and 39 minutes a night. I know, I know. I read everything I can about living longer, and then I'm up past 1 AM. [The CDC says](https://www.cdc.gov/sleep/data-and-statistics/adults.html) at least 7 hours, so I skipped about 20 days of sleep this year. So much to do, so little time to waste on sleeping!!
+
+![Infographic: an average night of 5 hours 39 minutes, asleep at 1:08 AM and up at 6:50 AM, against the 7 hours or more the CDC recommends. About 20 days of sleep skipped in 2026.](/images/sleep-2026.png)
 
 ---
 
