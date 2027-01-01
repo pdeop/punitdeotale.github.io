@@ -10,6 +10,8 @@ authors: ["punit-deotale"]
 
 2026 was all about AI. AI, AI, AI! My meme of the year is [Sundar Pichai saying it](https://www.youtube.com/shorts/c3smccgjG2o) I don't even know how many times in one keynote.
 
+![Meme: Sundar Pichai on stage, surrounded by the word AI over and over](/images/ai-ai-ai-meme.jpg)
+
 But honestly? He had a point. My productivity went through the roof, and some of what I got done this year still feels crazy to me.
 
 I'm a huge sci-fi nerd, so I'll just say it. It feels like we're getting closer to the singularity. I think out loud and a machine builds it. I have an AI assistant that reads my email every morning and tells me what needs me. I named it Jarvis. So original, right?? Some days I can't tell where I stop and the machine starts.
